@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 406｜Binary Colour Grid: keeps the photograph's true look in the upper half and turns the lower half into a binary character-art pixel-pop illustration on a cool pale grey-white ground. It distils the subject into one solid silhouette rasterised into a full-bleed array of monospaced digits, built with cell-by-cell characters, hard-edged flat colour fills and stepped pixel edges, with no outline. Saturated hues taken from the photo step through analogous light-and-shade blocks against crisp black digits. The subject sits low on the central axis, cropped by the bottom edge and balanced by sparse digit columns dropping from the top, with no added ornament or extra words beyond the image-building digits. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-406 or asks for binary character art, pixel-pop grids or digital-terminal posters from a photo.",
+  "short_description": "二进制彩格：把照片主体变成冷灰白底上由数码字符与鲜亮色格拼出的像素插画",
+  "zh-CN": {
+    "name": "二进制彩格",
+    "tagline": "把照片主体转成冷灰白底上由数码字符与鲜亮色格构成的像素波普画面。",
+    "look": "上半保留原照片的真实摄影风貌，下半以冷浅灰白为底，将照片主体提炼成整块剪影，再栅格化为等宽数码字符阵列。画面采用逐格字符排布、色格硬边平涂与阶梯像素边缘，不勾轮廓线，主体全靠黑色字符由疏到密聚集和成片色格显现；颜色取自原照片并随之变化，按明暗走出邻近色阶梯，在浅亮底色上形成高纯鲜亮色块与黑字的强对比，轻快而俏皮。字符网格满版铺开，主体压在中轴偏下并被底边裁切，上方由顶边垂落的稀疏字列配重，上疏下密保持均衡。空白处不加任何装饰，除组成画面的二进制字符外不配其他文字。",
+    "traits": [
+      "冷浅灰白底色",
+      "等宽二进制字符阵列",
+      "硬边平涂鲜亮色格",
+      "无轮廓阶梯像素边缘",
+      "顶边垂落稀疏字列",
+      "无额外配文装饰"
+    ],
+    "good": [
+      "轮廓鲜明、色彩明快的单个主体：戴墨镜的狗、红色踏板车、穿亮色雨衣的人",
+      "背景简洁、色块清楚的植物、食物或日常物件：蓝天下的向日葵、蛋筒冰淇淋、轮滑鞋",
+      "形态明确且自带亮色的小型建筑或空间角落：海边彩色救生亭、瓷砖墙前的椅子"
+    ],
+    "poor": [
+      "人物繁多、前后互相遮挡或靠极细纹理取胜的复杂场景，像素化后容易糊成一片",
+      "整体灰暗低饱和、缺少明显色相区分，或想保留柔和渐变与写实光影的照片",
+      "希望给主体描轮廓线、在空白处加装饰，或在画面里排入标题和文案的需求"
+    ]
+  },
+  "en": {
+    "name": "Binary Colour Grid",
+    "tagline": "Turns your photo's subject into a playful pixel-pop grid of monospaced digits and vivid colour cells.",
+    "look": "The upper half keeps the photograph's true photographic look, while the lower half turns it into a binary character-art pixel-pop illustration on a cool pale grey-white ground. The subject is distilled into one solid silhouette and rasterised into a full-bleed array of monospaced digits, built from cell-by-cell character setting, hard-edged flat colour fills and stepped pixel edges with no contour outline, emerging only where black digits gather from sparse to dense and coloured cells mass together. Hues come directly from the photograph and shift with it, stepping through analogous tones from light to shade as saturated, vivid blocks that contrast sharply with the black digits for a bright, playful, deadpan terminal feel. The subject sits low on the central axis and is cropped by the bottom edge, counterweighted by sparse columns of digits dropping from the top edge for an airy-above, dense-below balance, with nothing decorative in the empty space and no lettering beyond the digits that form the image.",
+    "traits": [
+      "Cool pale grey-white ground",
+      "Monospaced binary digit grid",
+      "Hard-edged vivid colour cells",
+      "Outlineless stepped pixel edges",
+      "Sparse top-edge digit columns",
+      "No extra text or ornament"
+    ],
+    "good": [
+      "A single subject with a clear silhouette and bright colour: a dog in sunglasses, a red scooter, a person in a yellow raincoat",
+      "Plants, food or everyday objects with crisp colour blocks against a simple backdrop: a sunflower, an ice cream cone, roller skates",
+      "Small buildings or rooms with distinct shape and vivid hues: a yellow beach hut, a bright chair by a tiled wall"
+    ],
+    "poor": [
+      "Crowded scenes or intricate subjects that rely on tiny overlapping details lost once simplified into stepped pixel cells",
+      "Dim, desaturated photos with little hue separation, or requests to keep soft gradients and realistic shading",
+      "Requests for drawn contour outlines, decorative elements in the empty space, or added titles and captions"
+    ]
+  },
+  "ja": {
+    "name": "二進数字の色格子",
+    "tagline": "写真の主体を冷たい淡灰白の地に、等幅の数字と鮮やかな色マスで組んだピクセルポップ画に変えます。",
+    "look": "上半分には写真本来の写真的な印象を残し、下半分は冷たく淡い灰白色の地に、二進数字の文字絵によるピクセルポップの挿絵を描きます。写真の主体をひとつの塊のシルエットに整理し、等幅のデジタル数字の格子へ変換して、ひとマスずつの文字配置と硬い輪郭の平塗り色マス、階段状のピクセル縁で組み上げます。輪郭線は描かず、疎から密へ集まる黒い数字と連なる色マスだけで主体が浮かび上がり、写真から取った色相が明暗に沿って隣り合う色階調の鮮やかな面となり、明るい地と黒い文字に明快で軽やかな対比を生みます。文字の格子は端まで広がり、主体は中央軸のやや下で底辺に裁ち落とされ、上辺から垂れる疎らな数字の列と上疎下密の釣り合いを取ります。余白には飾りを一切足さず、絵を形づくる数字以外の文字は入りません。",
+    "traits": [
+      "冷たい淡灰白の地",
+      "等幅の二進数字グリッド",
+      "硬い縁の鮮やかな平塗り色マス",
+      "輪郭線なしの階段状ピクセル縁",
+      "上辺から垂れる疎らな数字の列",
+      "余計な文字や装飾なし"
+    ],
+    "good": [
+      "輪郭が明快で色の鮮やかな単体：サングラスの犬、赤いスクーター、黄色いレインコートの人物",
+      "すっきりした背景に色面が映える植物・食べ物・日用品：青空のひまわり、アイスクリーム、ローラースケート",
+      "形と色がはっきりした小さな建物や室内の一角：海辺の監視小屋、タイル壁の前の椅子"
+    ],
+    "poor": [
+      "多くの対象が重なり合う混雑した場面や、細かな質感描写に頼る複雑な写真",
+      "全体的に暗く彩度の低い写真や、柔らかなグラデーション・写実的な陰影を残したい場合",
+      "輪郭線を入れたい、余白に飾りを足したい、あるいは見出しや文章を添えたい場合"
+    ]
+  },
+  "ko": {
+    "name": "이진수 색격자",
+    "tagline": "사진 속 주체를 차가운 옅은 회백색 바탕 위 고정폭 숫자와 선명한 색 칸의 픽셀 팝 그림으로 바꿉니다.",
+    "look": "위쪽 절반은 사진의 실제 촬영 느낌을 그대로 남기고, 아래쪽 절반은 차갑고 옅은 회백색 바탕 위에 이진 문자 그림 방식의 픽셀 팝 일러스트를 펼칩니다. 사진의 주체를 하나의 덩어리 실루엣으로 정리한 뒤 고정폭 디지털 숫자 배열로 격자화해, 칸마다 문자를 채우고 경계가 뚜렷한 평칠 색 칸과 계단 모양 픽셀 가장자리로 형태를 만듭니다. 윤곽선은 그리지 않으며 성글다가 촘촘하게 모이는 검은 숫자와 이어진 색 칸만으로 주체가 드러나고, 사진에서 가져온 색상이 명암에 따라 인접 색 단계로 나뉘어 밝은 바탕 위 선명한 색 블록과 검은 숫자 사이에 경쾌하고 장난스러운 대비를 이룹니다. 문자 격자는 화면 끝까지 차고, 주체는 중앙축 아래쪽에 놓여 하단 가장자리에 잘리며, 위쪽 끝에서 드문드문 떨어지는 숫자 열이 무게를 맞춰 위는 성글고 아래는 촘촘한 균형을 이룹니다. 빈 공간에는 어떤 장식도 넣지 않으며 그림을 이루는 숫자 외의 글자는 들어가지 않습니다.",
+    "traits": [
+      "차가운 옅은 회백색 바탕",
+      "고정폭 이진 숫자 배열",
+      "경계가 선명한 고채도 색 칸",
+      "윤곽선 없는 계단형 픽셀 가장자리",
+      "상단에서 떨어지는 성긴 숫자 열",
+      "별도 문구와 장식 없음"
+    ],
+    "good": [
+      "윤곽이 또렷하고 색이 선명한 단일 주체: 선글라스를 쓴 강아지, 빨간 스쿠터, 노란 우비를 입은 사람",
+      "배경이 단정하고 색 면이 분명한 식물·음식·생활 소품: 파란 하늘 아래 해바라기, 아이스크림 콘, 롤러스케이트",
+      "형태와 색감이 명확한 작은 건물이나 실내 한쪽: 바닷가 색채 감시탑, 타일 벽 앞 의자"
+    ],
+    "poor": [
+      "여러 대상이 겹치는 복잡한 군중 장면이나 아주 미세한 질감 표현이 핵심인 사진",
+      "전반적으로 어둡고 채도가 낮아 색상 구분이 약하거나, 부드러운 그라데이션과 사실적 음영을 살려야 하는 사진",
+      "주체에 윤곽선을 두르거나 빈 공간에 장식을 넣고, 제목이나 설명 문구를 함께 배치하려는 경우"
+    ]
+  },
+  "ar": {
+    "name": "شبكة الأرقام الثنائية الملونة",
+    "tagline": "يحوّل العنصر في صورتك إلى رسم بيكسل بوب من أرقام ثابتة العرض ومربعات لونية زاهية على خلفية باردة فاتحة.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي الحقيقي للصورة، بينما يتحول النصف السفلي إلى رسم بيكسل بوب بأسلوب فن الأرقام الثنائية فوق أرضية رمادية بيضاء باردة فاتحة. يُختزل العنصر الرئيسي في الصورة إلى كتلة ظلية واحدة ثم يُحوّل إلى مصفوفة شبكية من أرقام رقمية ثابتة العرض، بتوزيع رقم في كل خانة وتعبئة لونية مسطحة حادة الحواف وأطراف بيكسل متدرجة على هيئة درجات، من دون رسم خط محيط؛ إذ يبرز العنصر فقط بتجمّع الأرقام السوداء من متفرقة إلى كثيفة وبانضمام المربعات الملونة معاً. تُستمد الألوان من الصورة وتتغيّر بتغيّرها، متدرّجةً عبر درجات متجاورة وفق النور والظل في كتل مشبعة وزاهية تتباين بوضوح مع الأرقام السوداء على الأرضية المضيئة، لتمنح إحساساً مشرقاً ومرحاً بروح شاشة طرفية رقمية طريفة. تمتد الشبكة حتى الحواف الكاملة، ويستقر العنصر منخفضاً على المحور الأوسط مقطوعاً عند الحافة السفلية، وتوازنه أعمدة متفرقة من الأرقام تتدلّى من الحافة العلوية في توازن متخفّف أعلى اللوحة وكثيف أسفلها، من دون إضافة أي زخارف في الفراغ ومن دون أي كتابة أخرى غير الأرقام التي تبني الصورة.",
+    "traits": [
+      "أرضية رمادية بيضاء باردة فاتحة",
+      "مصفوفة أرقام ثنائية ثابتة العرض",
+      "مربعات لونية زاهية حادة الحواف",
+      "حواف بيكسل متدرجة بلا خط محيط",
+      "أعمدة أرقام متفرقة من الأعلى",
+      "بلا كتابة إضافية أو زخارف"
+    ],
+    "good": [
+      "عنصر واحد بحدود واضحة وألوان زاهية: كلب بنظارة شمسية، دراجة بخارية حمراء، شخص بمعطف مطر أصفر",
+      "نباتات أو أطعمة أو أشياء يومية بكتل لونية صريحة أمام خلفية بسيطة: دوّار شمس تحت سماء زرقاء، مخروط مثلجات، حذاء تزلج",
+      "مبانٍ صغيرة أو زوايا داخلية واضحة الشكل وذات ألوان حية: كوخ إنقاذ أصفر على الشاطئ، كرسي ملون أمام جدار بلاط"
+    ],
+    "poor": [
+      "مشاهد مزدحمة بعناصر متداخلة كثيرة أو صور تعتمد على تفاصيل دقيقة جداً تضيع عند تحويلها إلى مربعات بيكسل",
+      "صور قاتمة أو منخفضة التشبع تفتقر إلى تميّز لوني واضح، أو طلبات تحافظ على التدرجات الناعمة والظلال الواقعية",
+      "طلبات إضافة خطوط محيطية حول العنصر أو زخارف في الفراغ أو عناوين وعبارات مكتوبة على التصميم"
+    ]
+  }
+}
