@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 406｜Binary Colour Grid: keeps the photograph's true look in the upper half and turns the lower half into a binary character-art pixel-pop illustration on a cool pale grey-white ground. It distils the subject into one solid silhouette rasterised into a full-bleed array of monospaced digits, built with cell-by-cell characters, hard-edged flat colour fills and stepped pixel edges, with no outline. Saturated hues taken from the photo step through analogous light-and-shade blocks against crisp black digits. The subject sits low on the central axis, cropped by the bottom edge and balanced by sparse digit columns dropping from the top, with no added ornament or extra words beyond the image-building digits. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-406 or asks for binary character art, pixel-pop grids or digital-terminal posters from a photo.",
-  "short_description": "二进制彩格：把照片主体变成冷灰白底上由数码字符与鲜亮色格拼出的像素插画",
+  "short_description": "满格零一字符·硬边平涂·针式打印纸：把照片主体变成冷灰白底上由数码字符与鲜亮色格拼出的像素插画",
   "zh-CN": {
-    "name": "二进制彩格",
+    "name": "满格零一字符·硬边平涂·针式打印纸",
+    "old_name": "二进制彩格",
+    "open": "浪花、羽毛和花瓣，都被压成了冷白底上的锯齿色块，顶边还稀疏地垂着0和1，或者小方格。",
+    "points": [
+      {
+        "title": "火烈鸟踩进代码堆",
+        "text": "湿地火烈鸟那张，它抬起粉红细腿往前迈。淡粉白鸟身和灌木丛里，几乎排满黑色数字1。黑竖杠把软羽毛切成了硬格子，水鸟有了打印表的生硬劲儿。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "还没落定的字符水花",
+        "text": "冲浪少年那张，白浪花换成了白底黑字，还夹着成片青蓝方格。到了浪尖，字符越排越疏。靠着这圈散开的碎格，停住的浪头倒有了还在往上炸的势头。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "0和1在这里当颜料用：排得密，那块就沉；排得稀，那块就轻。写提示词时加上「字符由疏到密」，上头散、底下满，画面才坐得稳。画一棵圣诞树也合适：树身排满，树尖只飘几个数字。",
+    "trick_prompt": "冷浅灰白底像素字符画，主体栅格化为硬边色格与等宽0和1，不勾轮廓，取原图鲜亮邻近色；主体压在中轴偏下，顶边垂落稀疏字列。",
+    "when": "颜色鲜亮、色块分明的照片：海滩上的红伞、绿叶上的树蛙、红郁金香，或者小丑鱼。",
     "tagline": "把照片主体转成冷灰白底上由数码字符与鲜亮色格构成的像素波普画面。",
     "look": "上半保留原照片的真实摄影风貌，下半以冷浅灰白为底，将照片主体提炼成整块剪影，再栅格化为等宽数码字符阵列。画面采用逐格字符排布、色格硬边平涂与阶梯像素边缘，不勾轮廓线，主体全靠黑色字符由疏到密聚集和成片色格显现；颜色取自原照片并随之变化，按明暗走出邻近色阶梯，在浅亮底色上形成高纯鲜亮色块与黑字的强对比，轻快而俏皮。字符网格满版铺开，主体压在中轴偏下并被底边裁切，上方由顶边垂落的稀疏字列配重，上疏下密保持均衡。空白处不加任何装饰，除组成画面的二进制字符外不配其他文字。",
     "traits": [
